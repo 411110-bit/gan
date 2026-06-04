@@ -70,7 +70,7 @@ const server = http.createServer(async (req, res) => {
     const pieces = pathname.split('/').filter(Boolean);
     const cardId = pieces.length > 2 ? pieces[2] : null;
 
-    if (method === 'GET') {
+    if (method === 'GET' || method === 'HEAD') {
       if (cardId) {
         const card = cards.find(item => item.id === cardId);
         return card ? sendJSON(res, 200, card) : sendJSON(res, 404, { error: 'Card not found' });
