@@ -1,0 +1,18 @@
+[
+  {
+    "id": "1",
+    "word": "serendipity",
+    "meaning": "意外收穫；幸運的發現",
+    "partOfSpeech": "名詞",
+    "example": "Finding that book in the attic was pure serendipity.",
+    "rootAnalysis": "sero-（意外） + -dipity（來自希臘語，意為發現）"
+  },
+  {
+    "id": "2",
+    "word": "meticulous",
+    "meaning": "一絲不苟的；非常仔細的",
+    "partOfSpeech": "形容詞",
+    "example": "She kept meticulous notes during the experiment.",
+    "rootAnalysis": "meta-（變化） + -culous（表形容詞，細小）"
+  }
+]

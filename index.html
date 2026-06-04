@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>單字翻牌學習</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <main class="container">
+    <h1>單字翻牌學習卡</h1>
+    <div class="card-wrapper">
+      <div class="card" id="wordCard">
+        <div class="card-face card-front">
+          <div class="word-title" id="wordText">載入中...</div>
+          <div class="hint">點擊卡片翻到背面</div>
+        </div>
+        <div class="card-face card-back">
+          <div class="back-header">
+            <span class="label">中文解釋</span>
+            <p class="meaning" id="meaningText"></p>
+          </div>
+          <div class="detail-item">
+            <span class="label">詞性</span>
+            <p id="posText"></p>
+          </div>
+          <div class="detail-item">
+            <span class="label">例句</span>
+            <p id="exampleText"></p>
+          </div>
+          <div class="detail-item">
+            <span class="label">字根分析</span>
+            <p id="rootText"></p>
+          </div>
+        </div>
+      </div>
+    </div>
+    <div class="card-controls">
+      <button id="prevCardBtn" class="action-button" type="button">上一張</button>
+      <button id="nextCardBtn" class="action-button" type="button">下一張</button>
+      <a href="admin.html" class="action-button">管理頁面</a>
+    </div>
+  </main>
+  <script src="script.js"></script>
+</body>
+</html>

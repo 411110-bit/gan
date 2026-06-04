@@ -1,0 +1,12 @@
+{
+  "name": "gan-flashcards",
+  "version": "1.0.0",
+  "description": "Simple flashcard app with admin page and API, no frameworks.",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "engines": {
+    "node": ">=18"
+  }
+}

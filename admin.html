@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>管理頁面 - 單字卡片</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <main class="container">
+    <h1>單字卡管理</h1>
+    <section class="admin-panel">
+      <div class="admin-list">
+        <h2>卡片清單</h2>
+        <ul id="cardList"></ul>
+        <button id="newCardButton" class="action-button">新增卡片</button>
+      </div>
+      <form id="cardForm" class="admin-form">
+        <h2 id="formTitle">編輯卡片</h2>
+        <label>
+          英文單字
+          <input type="text" id="wordInput" required />
+        </label>
+        <label>
+          中文解釋
+          <textarea id="meaningInput" rows="2" required></textarea>
+        </label>
+        <label>
+          詞性
+          <input type="text" id="posInput" required />
+        </label>
+        <label>
+          例句
+          <textarea id="exampleInput" rows="3"></textarea>
+        </label>
+        <label>
+          字根分析
+          <textarea id="rootInput" rows="2"></textarea>
+        </label>
+        <div class="form-actions">
+          <button type="submit" class="action-button">儲存卡片</button>
+          <button type="button" id="deleteCardButton" class="delete-button">刪除卡片</button>
+        </div>
+      </form>
+    </section>
+  </main>
+  <script src="admin.js"></script>
+</body>
+</html>
